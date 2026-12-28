@@ -314,9 +314,9 @@ export default function ChatWidget({
               >
                 <X size={13} />
               </button>
-              <div className="jivo-greeting-title">Алиса · Автотовары</div>
+              <div className="jivo-greeting-title">Алиса · ИИ-ассистент</div>
               <div className="jivo-greeting-text">
-                Здравствуйте! Помогу подобрать автотовары, масла, шины и аксессуары для вашего авто.
+                Здравствуйте! Спросите о чём угодно — найду актуальную информацию в интернете.
               </div>
             </div>
           )}
