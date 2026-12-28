@@ -291,8 +291,12 @@ app.post('/api/chat', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(
-    `[JivoAI Server] Listening on http://localhost:${PORT} (provider: OpenRouter, model: ${DEFAULT_MODEL}, webSearch: enabled)`
-  );
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(
+      `[JivoAI Server] Listening on http://localhost:${PORT} (provider: OpenRouter, model: ${DEFAULT_MODEL}, webSearch: enabled)`
+    );
+  });
+}
+
+export default app;
