@@ -1,0 +1,120 @@
+:root,
+[data-theme='light'] {
+  --bg-page: #f3f6f8;
+  --bg-page-gradient: radial-gradient(circle at 15% 15%, rgba(0, 185, 86, 0.08), transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(14, 165, 233, 0.07), transparent 45%);
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+
+  /* Jivo brand accent */
+  --jivo-green: #00b956;
+  --jivo-green-hover: #00a34b;
+  --jivo-green-soft: rgba(0, 185, 86, 0.12);
+  --jivo-header-bg: linear-gradient(135deg, #00b956 0%, #009c48 100%);
+  --jivo-header-text: #ffffff;
+  --jivo-header-subtext: rgba(255, 255, 255, 0.86);
+
+  /* Widget surfaces */
+  --widget-bg: #ffffff;
+  --widget-feed-bg: #f1f5f9;
+  --widget-input-bg: #ffffff;
+  --widget-footer-bg: #f8fafc;
+  --widget-shadow: 0 20px 50px rgba(15, 23, 42, 0.16), 0 4px 14px rgba(15, 23, 42, 0.08);
+
+  /* Message bubbles */
+  --bubble-ai-bg: #ffffff;
+  --bubble-ai-text: #1e293b;
+  --bubble-ai-border: #e2e8f0;
+  --bubble-user-bg: #00b956;
+  --bubble-user-text: #ffffff;
+  --bubble-system-bg: #e2e8f0;
+  --bubble-system-text: #475569;
+
+  /* Chips & controls */
+  --chip-bg: #ffffff;
+  --chip-text: #009143;
+  --chip-border: rgba(0, 185, 86, 0.35);
+  --chip-hover-bg: rgba(0, 185, 86, 0.08);
+
+  --icon-btn-hover: rgba(15, 23, 42, 0.06);
+  --header-btn-hover: rgba(255, 255, 255, 0.18);
+  --popover-bg: #ffffff;
+  --popover-shadow: 0 10px 30px rgba(15, 23, 42, 0.14);
+}
+
+[data-theme='dark'] {
+  --bg-page: #0b1120;
+  --bg-page-gradient: radial-gradient(circle at 15% 15%, rgba(0, 185, 86, 0.14), transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(56, 189, 248, 0.09), transparent 45%);
+  --bg-card: #111827;
+  --bg-card-subtle: #1e293b;
+  --border-subtle: #1f2937;
+  --border-strong: #334155;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+
+  /* Jivo brand accent adapted for dark mode */
+  --jivo-green: #10b981;
+  --jivo-green-hover: #059669;
+  --jivo-green-soft: rgba(16, 185, 129, 0.16);
+  --jivo-header-bg: linear-gradient(135deg, #065f46 0%, #047857 100%);
+  --jivo-header-text: #f8fafc;
+  --jivo-header-subtext: rgba(248, 250, 252, 0.8);
+
+  /* Widget surfaces */
+  --widget-bg: #111827;
+  --widget-feed-bg: #0b1220;
+  --widget-input-bg: #111827;
+  --widget-footer-bg: #0f172a;
+  --widget-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+
+  /* Message bubbles */
+  --bubble-ai-bg: #1e293b;
+  --bubble-ai-text: #f1f5f9;
+  --bubble-ai-border: #334155;
+  --bubble-user-bg: #059669;
+  --bubble-user-text: #ffffff;
+  --bubble-system-bg: #1e293b;
+  --bubble-system-text: #94a3b8;
+
+  /* Chips & controls */
+  --chip-bg: #1e293b;
+  --chip-text: #34d399;
+  --chip-border: rgba(52, 211, 153, 0.35);
+  --chip-hover-bg: rgba(16, 185, 129, 0.16);
+
+  --icon-btn-hover: rgba(255, 255, 255, 0.08);
+  --header-btn-hover: rgba(255, 255, 255, 0.14);
+  --popover-bg: #1e293b;
+  --popover-shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}

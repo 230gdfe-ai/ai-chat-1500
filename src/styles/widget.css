@@ -1,0 +1,1036 @@
+/* ==================== Demo Page ==================== */
+.demo-shell {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  background-image: var(--bg-page-gradient);
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.25s ease;
+}
+
+.demo-topbar {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.demo-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.demo-brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--jivo-header-bg);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 185, 86, 0.25);
+}
+
+.demo-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+}
+
+.theme-toggle-pill:hover {
+  border-color: var(--jivo-green);
+  transform: translateY(-1px);
+}
+
+.demo-main {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 36px 24px 120px;
+  flex: 1;
+}
+
+.demo-hero {
+  max-width: 680px;
+  margin-bottom: 40px;
+}
+
+.demo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--jivo-green-soft);
+  color: var(--jivo-green);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.demo-hero h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.demo-hero p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.demo-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 12px;
+  border: none;
+  background: var(--jivo-green);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 185, 86, 0.25);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: var(--jivo-green-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-card-subtle);
+}
+
+.demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.demo-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 20px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.demo-card:hover {
+  border-color: var(--jivo-green);
+  transform: translateY(-2px);
+}
+
+.demo-card-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--jivo-green-soft);
+  color: var(--jivo-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.demo-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.demo-card p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+/* ==================== Floating Chat Widget ==================== */
+.jivo-widget-root {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+/* Greeting Bubble */
+.jivo-greeting-bubble {
+  position: relative;
+  max-width: 270px;
+  background: var(--widget-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px 16px 4px 16px;
+  padding: 12px 32px 12px 14px;
+  box-shadow: var(--popover-shadow);
+  cursor: pointer;
+  animation: jivoSlideUp 0.28s ease-out;
+}
+
+.jivo-greeting-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--jivo-green);
+  margin-bottom: 3px;
+}
+
+.jivo-greeting-text {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.jivo-greeting-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.jivo-greeting-close:hover {
+  background: var(--icon-btn-hover);
+  color: var(--text-primary);
+}
+
+/* Launcher Button & Water Ripple */
+.jivo-launcher-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jivo-ripple-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.jivo-ripple-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--jivo-green);
+  background: radial-gradient(
+    circle,
+    rgba(0, 185, 86, 0.24) 0%,
+    rgba(0, 185, 86, 0.08) 55%,
+    rgba(0, 185, 86, 0) 75%
+  );
+  opacity: 0;
+  transform: scale(1);
+  will-change: transform, opacity;
+  animation: jivoWaterRipple 1.6s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+.jivo-ripple-ring-2 {
+  animation-delay: 0.28s;
+}
+
+.jivo-ripple-ring-3 {
+  animation-delay: 0.56s;
+}
+
+.jivo-launcher {
+  position: relative;
+  z-index: 1;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: var(--jivo-header-bg);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(0, 185, 86, 0.38);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+.jivo-launcher:hover {
+  transform: scale(1.06);
+  box-shadow: 0 14px 32px rgba(0, 185, 86, 0.45);
+}
+
+.jivo-launcher-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--bg-page);
+}
+
+/* Chat Window */
+.jivo-window {
+  width: 380px;
+  height: 580px;
+  max-height: calc(100vh - 110px);
+  background: var(--widget-bg);
+  border-radius: 18px;
+  box-shadow: var(--widget-shadow);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: jivoOpen 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Header */
+.jivo-header {
+  background: var(--jivo-header-bg);
+  color: var(--jivo-header-text);
+  padding: 14px 14px 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.jivo-header-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.jivo-avatar {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+}
+
+.jivo-online-dot {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #4ade80;
+  border: 2px solid #009c48;
+}
+
+.jivo-header-text {
+  min-width: 0;
+}
+
+.jivo-header-name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jivo-ai-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.jivo-header-status {
+  font-size: 12px;
+  color: var(--jivo-header-subtext);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jivo-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.jivo-header-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--jivo-header-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.jivo-header-btn:hover {
+  background: var(--header-btn-hover);
+}
+
+/* Message List Stage & 3D Snow Background */
+.jivo-messages-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: var(--widget-feed-bg);
+  overflow: hidden;
+}
+
+.jivo-snow-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.jivo-snow-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Message List */
+.jivo-messages {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  overflow-y: auto;
+  padding: 16px 14px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.jivo-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.jivo-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.jivo-messages::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+.jivo-date-divider {
+  align-self: center;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: var(--bubble-system-bg);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.jivo-msg-row {
+  display: flex;
+  flex-direction: column;
+  max-width: 84%;
+  animation: jivoFadeIn 0.2s ease-out;
+}
+
+.jivo-msg-row.ai {
+  align-self: flex-start;
+}
+
+.jivo-msg-row.user {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.jivo-msg-row.system {
+  align-self: center;
+  max-width: 92%;
+}
+
+.jivo-system-pill {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--bubble-system-text);
+  background: var(--bubble-system-bg);
+  padding: 6px 12px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.jivo-bubble {
+  padding: 10px 13px;
+  font-size: 13.5px;
+  line-height: 1.48;
+  white-space: pre-line;
+  word-wrap: break-word;
+}
+
+.jivo-msg-row.ai .jivo-bubble {
+  background: var(--bubble-ai-bg);
+  color: var(--bubble-ai-text);
+  border: 1px solid var(--bubble-ai-border);
+  border-radius: 14px 14px 14px 4px;
+}
+
+.jivo-msg-row.user .jivo-bubble {
+  background: var(--bubble-user-bg);
+  color: var(--bubble-user-text);
+  border-radius: 14px 14px 4px 14px;
+}
+
+.jivo-attachment-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.jivo-msg-row.ai .jivo-attachment-chip {
+  background: var(--jivo-green-soft);
+  color: var(--jivo-green);
+}
+
+.jivo-link-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.jivo-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--chip-border);
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.jivo-link-btn:hover {
+  background: var(--chip-hover-bg);
+  border-color: var(--jivo-green);
+  transform: translateY(-1px);
+}
+
+.jivo-link-btn-icon {
+  flex-shrink: 0;
+}
+
+.jivo-link-btn-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.jivo-msg-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--text-muted);
+  padding: 0 2px;
+}
+
+.jivo-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--widget-bg);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.jivo-speak-btn:hover {
+  border-color: var(--jivo-green);
+  color: var(--jivo-green);
+}
+
+.jivo-speak-btn.speaking {
+  background: var(--jivo-green-soft);
+  border-color: var(--jivo-green);
+  color: var(--jivo-green);
+}
+
+/* Typing indicator */
+.jivo-typing-bubble {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 14px;
+  background: var(--bubble-ai-bg);
+  border: 1px solid var(--bubble-ai-border);
+  border-radius: 14px 14px 14px 4px;
+}
+
+.jivo-typing-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  animation: jivoBounce 1.2s infinite ease-in-out;
+}
+
+.jivo-typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.jivo-typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+/* Quick Replies Slider */
+.jivo-quick-replies-slider {
+  padding: 8px 8px;
+  background: var(--widget-feed-bg);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.jivo-quick-replies-track {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 2px 0;
+}
+
+.jivo-quick-replies-track::-webkit-scrollbar {
+  display: none;
+}
+
+.jivo-slider-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: var(--widget-bg);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+
+.jivo-slider-btn:hover:not(:disabled) {
+  border-color: var(--jivo-green);
+  color: var(--jivo-green);
+}
+
+.jivo-slider-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.jivo-chip {
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--chip-border);
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.jivo-chip:hover {
+  background: var(--chip-hover-bg);
+  transform: translateY(-1px);
+}
+
+/* Input area */
+.jivo-input-wrap {
+  position: relative;
+  background: var(--widget-input-bg);
+  border-top: 1px solid var(--border-subtle);
+  padding: 10px 12px 8px;
+  flex-shrink: 0;
+}
+
+.jivo-input-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.jivo-textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 13.5px;
+  line-height: 1.45;
+  max-height: 92px;
+  min-height: 24px;
+  padding: 5px 4px;
+}
+
+.jivo-textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.jivo-input-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.jivo-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.jivo-icon-btn:hover {
+  background: var(--icon-btn-hover);
+  color: var(--text-primary);
+}
+
+.jivo-mic-btn.listening {
+  background: rgba(239, 68, 68, 0.14);
+  color: #ef4444;
+  animation: jivoMicPulse 1.2s ease-in-out infinite;
+}
+
+.jivo-mic-btn.listening:hover {
+  background: rgba(239, 68, 68, 0.22);
+  color: #dc2626;
+}
+
+.jivo-voice-banner {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 6px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+.jivo-voice-pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ef4444;
+  flex-shrink: 0;
+  animation: jivoMicPulse 1s ease-in-out infinite;
+}
+
+.jivo-voice-error {
+  margin-bottom: 6px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #d97706;
+  font-size: 11.5px;
+}
+
+@keyframes jivoMicPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+.jivo-send-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: none;
+  background: var(--jivo-green);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, opacity 0.15s ease, transform 0.12s ease;
+}
+
+.jivo-send-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.jivo-send-btn:not(:disabled):hover {
+  background: var(--jivo-green-hover);
+  transform: scale(1.04);
+}
+
+/* Emoji popover */
+.jivo-emoji-popover {
+  position: absolute;
+  bottom: 64px;
+  right: 12px;
+  background: var(--popover-bg);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+  box-shadow: var(--popover-shadow);
+  z-index: 20;
+  animation: jivoFadeIn 0.15s ease-out;
+}
+
+.jivo-emoji-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jivo-emoji-btn:hover {
+  background: var(--icon-btn-hover);
+}
+
+/* Footer branding */
+.jivo-footer {
+  background: var(--widget-footer-bg);
+  border-top: 1px solid var(--border-subtle);
+  padding: 6px 12px;
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.jivo-footer strong {
+  color: var(--jivo-green);
+  font-weight: 600;
+}
+
+/* Animations */
+@keyframes jivoOpen {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes jivoSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes jivoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes jivoWaterRipple {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  65% {
+    opacity: 0.32;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes jivoBounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jivo-ripple-ring {
+    animation: none;
+    display: none;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .jivo-widget-root {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .jivo-window {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+}
